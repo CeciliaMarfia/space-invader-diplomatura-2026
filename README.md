@@ -1,5 +1,5 @@
 # Space invader 🚀👽
-## Proyecto Diplomatura en Deportes Electrónicos 2025
+## Proyecto Diplomatura en Deportes Electrónicos 2026
 Este repositorio contiene el proyecto **Space invader**, desarrollado en el marco del **Módulo 6: Juegos Serios** de la Diplomatura en Deportes Electrónicos de la UNLP. La aplicación fue creada con **MIT AppInventor** para dispositivos móviles Android.
 
 ## 🎮 Descripción del juego
