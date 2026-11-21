@@ -10,7 +10,7 @@ Tiene tres pantallas: inicio, juego y final con el puntaje.
 
 ## Contenido
 
-- `spaceInvader.aia`: proyecto de App Inventor.
+- `space-invader.aia`: proyecto de App Inventor.
 - `images/` y `sounds/`: recursos gráficos y de sonido.
 
 ## Cómo abrirlo
