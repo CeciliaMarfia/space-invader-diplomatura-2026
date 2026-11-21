@@ -1,26 +1,20 @@
-# Space invader 🚀👽
-## Proyecto Diplomatura en Deportes Electrónicos 2026
-Este repositorio contiene el proyecto **Space invader**, desarrollado en el marco del **Módulo 6: Juegos Serios** de la Diplomatura en Deportes Electrónicos de la UNLP. La aplicación fue creada con **MIT AppInventor** para dispositivos móviles Android.
+# Space Invader
 
-## 🎮 Descripción del juego
+Minijuego para Android desarrollado con MIT App Inventor en el Módulo 6 (Juegos Serios) de la Diplomatura en Deportes Electrónicos de la UNLP, edición 2026.
 
-El objetivo del minijuego es capturar 15 cristales de Helio-3 que van apareciendo mientras se navega por el espacio. Para lograrlo, el jugador controla la nave que puede ir desplazando por toda la pantalla pero cuidado ¡si la nave choca contra un meteorito explota y pierde el juego!
+## El juego
 
-## 🖥️ Pantallas del juego
+El jugador maneja una nave por la pantalla y tiene que recolectar 15 cristales de helio-3 sin chocar contra los meteoritos. Si choca, pierde la partida.
 
-1. **Pantalla de inicio**: Presentación del minijuego.
-2. **Pantalla de juego**: Interacción con la nave espacial, meteoritos y cristales.
-3. **Pantalla final**: Muestra del puntaje y opción para volver a jugar.
+Tiene tres pantallas: inicio, juego y final con el puntaje.
 
-## 📂 Contenido del repositorio
+## Contenido
 
-- `spaceInvader.aia`: Archivo fuente del proyecto para importar en MIT AppInventor.
-- `instrucciones/`: Guía original con el paso a paso para el desarrollo.
-- `recursos/`: Carpeta con imágenes, sonidos u otros materiales utilizados.
+- `spaceInvader.aia`: proyecto de App Inventor.
+- `images/` y `sounds/`: recursos gráficos y de sonido.
 
-## 🚀 Cómo usar este proyecto
+## Cómo abrirlo
 
-1. Ingresá a [MIT AppInventor](https://appinventor.mit.edu/).
-2. Importá el archivo `.aia` desde este repositorio.
-3. Ejecutalo en un emulador o dispositivo Android físico.
- 
+1. Entrar a [MIT App Inventor](https://appinventor.mit.edu/).
+2. Importar el archivo `.aia` desde *Projects > Import project (.aia)*.
+3. Ejecutarlo en el emulador o en un dispositivo Android con MIT AI2 Companion.
